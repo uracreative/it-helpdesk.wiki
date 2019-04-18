@@ -2,7 +2,7 @@ We use Mattermost for our online conversations.
 
 **Signing in:**
 
-When you head over to [chat.ura.design], you'll be greeted by this page
+When you head over to [chat.ura.design](https://chat.ura.design), you'll be greeted by this page
 
 ![Starting Page Log In](https://github.com/uracreative/it-helpdesk/raw/master/Mattermost1.png)
 
