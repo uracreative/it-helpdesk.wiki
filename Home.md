@@ -2,3 +2,4 @@ Welcome to the it-helpdesk wiki! The wiki pages are several services that we use
 * [Mattermost](https://github.com/uracreative/it-helpdesk/wiki/Mattermost-wiki)
 * [Nextcloud](link)
 * [ProtonMail](https://github.com/uracreative/it-helpdesk/wiki/ProtonMail-wiki)
+* [Etherpad](Link)
